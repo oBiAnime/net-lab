@@ -1,0 +1,8 @@
+<Project>
+  <!-- Impostazioni comuni a tutti i progetti della solution. -->
+  <PropertyGroup>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+</Project>
