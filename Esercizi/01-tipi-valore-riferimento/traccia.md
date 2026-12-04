@@ -16,15 +16,15 @@ Verificare *con il codice* quello che abbiamo visto a parole:
 
 | File | Cosa fare |
 |---|---|
-| `src/ColloquioNetLab/Esercizio01/Snippets01.cs` | **Solo leggere**, non modificare |
-| `src/ColloquioNetLab/Esercizio01/Previsioni01.cs` | Parte A: scrivi le tue previsioni |
-| `src/ColloquioNetLab/Esercizio01/Statistiche.cs` | Parte B: `SommaSenzaBoxing` |
-| `src/ColloquioNetLab/Dominio/Prodotto.cs` | Parte C: `Clona()` |
-| `src/ColloquioNetLab/Esercizio01/CopieListe.cs` | Parte C: `CopiaShallow`, `CopiaDeep` |
-| `src/ColloquioNetLab/Esercizio01/Cache.cs` | Parte D: `Imposta`, `ProvaOttenere` |
-| `src/ColloquioNetLab/Dominio/Prezzo.cs` | Parte E (bonus): `IEquatable<Prezzo>` |
+| `src/NetLab/Esercizio01/Snippets01.cs` | **Solo leggere**, non modificare |
+| `src/NetLab/Esercizio01/Previsioni01.cs` | Parte A: scrivi le tue previsioni |
+| `src/NetLab/Esercizio01/Statistiche.cs` | Parte B: `SommaSenzaBoxing` |
+| `src/NetLab/Dominio/Prodotto.cs` | Parte C: `Clona()` |
+| `src/NetLab/Esercizio01/CopieListe.cs` | Parte C: `CopiaShallow`, `CopiaDeep` |
+| `src/NetLab/Esercizio01/Cache.cs` | Parte D: `Imposta`, `ProvaOttenere` |
+| `src/NetLab/Dominio/Prezzo.cs` | Parte E (bonus): `IEquatable<Prezzo>` |
 
-I test sono in `tests/ColloquioNetLab.Tests/Esercizio01/`. All'inizio sono **quasi tutti rossi apposta** (20 su 23): diventano verdi man mano che completi le parti. I 3 già verdi sono dimostrazioni da leggere.
+I test sono in `tests/NetLab.Tests/Esercizio01/`. All'inizio sono **quasi tutti rossi apposta** (20 su 23): diventano verdi man mano che completi le parti. I 3 già verdi sono dimostrazioni da leggere.
 
 Per lanciare solo i test di questo esercizio:
 

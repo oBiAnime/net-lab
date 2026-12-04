@@ -1,4 +1,4 @@
-# Colloquio .NET Lab
+# NetLab
 
 Laboratorio di esercizi C# / .NET che **cresce insieme al piano di studio** (dicembre 2026 – inizio gennaio 2027) in preparazione al colloquio Senior .NET / Integration Developer.
 
@@ -14,31 +14,40 @@ Ogni esercizio dura 10–15 minuti, si fa alla fine di un blocco di teoria e **r
 ## Aprire e lanciare
 
 ```bash
-cd colloquio-net-lab
+cd NetLab
 dotnet test                                            # tutti i test
 dotnet test --filter "FullyQualifiedName~Esercizio01"  # solo un esercizio
 ```
 
-In Visual Studio / Rider apri `ColloquioNetLab.sln` e usa il Test Explorer.
+In Visual Studio / Rider apri `NetLab.sln` e usa il Test Explorer.
 
 **I test rossi sono voluti.** Ogni esercizio parte con test che falliscono e con messaggi in italiano che dicono cosa manca ("Previsione non ancora compilata…", "…non è ancora implementato: cerca il TODO…"). L'esercizio è finito quando i suoi test sono verdi.
 
 ## Struttura
 
 ```
-colloquio-net-lab/
-├── ColloquioNetLab.sln
+NetLab/
+├── NetLab.sln
 ├── global.json                 # versione SDK
 ├── Directory.Build.props       # impostazioni comuni (nullable, LangVersion…)
 ├── Esercizi/                   # le tracce: una cartella per esercizio
 │   ├── 01-tipi-valore-riferimento/traccia.md
-│   └── 02-…/README.md          # segnaposto degli esercizi futuri
-├── src/ColloquioNetLab/        # codice (class library)
-│   ├── Dominio/                # tipi condivisi che crescono: Prezzo, Prodotto, …
-│   └── Esercizio01/            # codice di partenza con i TODO
-└── tests/ColloquioNetLab.Tests/  # test xUnit
+│   ├── 02-pilastri-oop-abstract-interface/traccia.md
+│   ├── 03-accoppiamento-dip/traccia.md
+│   ├── 04-di-lifetimes-captive/traccia.md
+│   └── 05-…/README.md          # segnaposto degli esercizi futuri
+├── src/NetLab/                 # codice (class library)
+│   ├── Dominio/                # tipi condivisi che crescono: Prezzo, Prodotto, Carrello, Ordine, …
+│   ├── Esercizio01/            # codice di partenza con i TODO
+│   ├── Esercizio02/
+│   ├── Esercizio03/
+│   └── Esercizio04/
+└── tests/NetLab.Tests/         # test xUnit
     ├── Infrastruttura/         # helper per messaggi didattici
-    └── Esercizio01/
+    ├── Esercizio01/
+    ├── Esercizio02/
+    ├── Esercizio03/
+    └── Esercizio04/
 ```
 
 Ogni traccia (`traccia.md`) contiene: obiettivo, cosa implementare, criteri di verifica, collegamento alla teoria e domande da colloquio.
@@ -50,9 +59,9 @@ Il venerdì è giorno di ripasso: insieme al ripasso arriva il materiale per il 
 | # | Esercizio | Quando | Stato |
 |---|---|---|---|
 | 01 | Tipi valore/riferimento, boxing, generics, shallow/deep copy | 1 dic | **Pronto** |
-| 02 | Pilastri OOP, classe astratta vs interfaccia, `sealed` | 2–3 dic | in arrivo |
-| 03 | Accoppiamento e Dependency Inversion | 3 dic | in arrivo |
-| 04 | DI: lifetimes e captive dependency | ven 4 dic | in arrivo |
+| 02 | Pilastri OOP, classe astratta vs interfaccia, `sealed` | 2 dic | **Pronto** |
+| 03 | Accoppiamento e Dependency Inversion | 3 dic | **Pronto** |
+| 04 | DI: lifetimes e captive dependency | sab 5 dic | **Pronto** |
 | 05 | static vs Singleton (`Lazy<T>`) vs Singleton della DI | weekend 5–6 dic | in arrivo |
 | 06 | `Task.WhenAll` vs `Parallel.ForEachAsync` | weekend 5–6 dic | in arrivo |
 | 07 | EF Core: le basi | weekend 5–6 dic | in arrivo |
@@ -94,10 +103,16 @@ Il repository è anche un'occasione per esercitarsi con Git.
 - Quando arriva un nuovo esercizio, i file nuovi vanno **aggiunti** al repo senza toccare le tue soluzioni precedenti.
 - `bin/` e `obj/` sono già esclusi dal `.gitignore`.
 
+## Nome: NetLab
+
+Si chiamano **NetLab** la cartella sul PC, il repository Git, la solution (`NetLab.sln`), i progetti (`src/NetLab`, `tests/NetLab.Tests`) e i namespace C#.
+
+Se hai già sul computer la versione precedente (`colloquio-net-lab` / `ColloquioNetLab`), non rinomare a mano i progetti: segui il foglio `RINOMINA-E-AGGIORNA.md` che accompagna lo zip. Ti guida a mettere da parte le tue soluzioni dell'esercizio 01, sostituire il contenuto del repository e rimettere i tuoi file adattando i namespace.
+
 ## Caricarlo sul tuo Git
 
 ```bash
-cd colloquio-net-lab
+cd NetLab
 git init -b main
 git add .
 git commit -m "setup: struttura del laboratorio ed esercizio 01"

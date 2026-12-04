@@ -1,7 +1,5 @@
 # Esercizio 03 – Accoppiamento e Dependency Inversion
 
-**Quando:** 3 dicembre
+**Quando:** 3 dicembre · **Stato:** pronto
 
-`ServizioOrdini` che oggi fa `new RepositoryProdotti()`: lo si disaccoppia con `IRepositoryProdotti` e un fake nei test.
-
-> Traccia completa e codice di partenza arriveranno a fine blocco. Per ora questa cartella è solo un segnaposto.
+La traccia completa è in [traccia.md](traccia.md).
