@@ -1,3 +1,5 @@
+using System.Diagnostics.CodeAnalysis;
+
 namespace NetLab.Dominio;
 
 /// <summary>
@@ -6,7 +8,7 @@ namespace NetLab.Dominio;
 /// In un esercizio successivo lo renderemo immutabile (readonly record struct).
 /// </summary>
 // BONUS esercizio 01: fai implementare a Prezzo l'interfaccia IEquatable<Prezzo>.
-public struct Prezzo
+public struct Prezzo: IEquatable<Prezzo>
 {
     public decimal Importo { get; set; }
     public string Valuta { get; set; }
@@ -18,4 +20,9 @@ public struct Prezzo
     }
 
     public override string ToString() => $"{Importo:0.00} {Valuta}";
+
+    public bool Equals(Prezzo other)
+    {
+        return (Importo == other.Importo && Valuta == other.Valuta);
+    }
 }

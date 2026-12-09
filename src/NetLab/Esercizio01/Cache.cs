@@ -24,14 +24,17 @@ public class Cache<T>
     public void Imposta(string chiave, T valore)
     {
         // TODO Esercizio 01 – parte D.
-        throw new NotImplementedException("TODO Esercizio 01 – parte D: implementa Cache<T>.Imposta");
+        //throw new NotImplementedException("TODO Esercizio 01 – parte D: implementa Cache<T>.Imposta");
+        _elementi[chiave] = valore;
+        InserimentiTotali++;
     }
 
     /// <summary>Restituisce true e il valore se la chiave è presente.</summary>
     public bool ProvaOttenere(string chiave, out T? valore)
     {
         // TODO Esercizio 01 – parte D.
-        throw new NotImplementedException("TODO Esercizio 01 – parte D: implementa Cache<T>.ProvaOttenere");
+        //throw new NotImplementedException("TODO Esercizio 01 – parte D: implementa Cache<T>.ProvaOttenere");
+        return _elementi.TryGetValue(chiave, out valore);
     }
 
     /// <summary>Solo per i test: azzera il contatore static di questo tipo chiuso.</summary>
